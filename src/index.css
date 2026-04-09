@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+/* ── Light mode defaults ── */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* ── Dark mode ── */
+body.dark {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+/* dark card surfaces */
+body.dark .dark-card {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #e2e8f0;
+}
+
+body.dark .dark-sidebar {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+body.dark .dark-header {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+body.dark .dark-text-primary   { color: #f1f5f9 !important; }
+body.dark .dark-text-secondary { color: #94a3b8 !important; }
+body.dark .dark-text-muted    { color: #64748b !important; }
+body.dark .dark-input { background-color: #0f172a !important; border-color: #334155 !important; color: #e2e8f0 !important; }
+body.dark .dark-row-hover:hover { background-color: #1e293b !important; }
+body.dark .dark-divider { border-color: #334155 !important; }
+body.dark .dark-tag-bg { background-color: #0f172a !important; }
+body.dark .dark-subtle { background-color: #334155 !important; }
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 2px; }
+body.dark ::-webkit-scrollbar-thumb { background: #475569; }
+
+/* Recharts tooltip override */
+.recharts-tooltip-wrapper { outline: none !important; }
+
+/* Table hover */
+.table-row-hover:hover { background-color: #f8fafc; }
+
+/* Pulse animation for live indicator */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.pulse-dot { animation: pulse-dot 1.5s ease-in-out infinite; }
+
+/* Fade in up */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-in-up { animation: fadeInUp 0.4s ease-out both; }
+
+/* Slide in right for history drawer */
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0; }
+  to   { transform: translateX(0);   opacity: 1; }
+}
+.slide-in-right { animation: slideInRight 0.3s cubic-bezier(0.22,1,0.36,1) both; }
+
+/* Notification badge pulse */
+@keyframes notif-pulse {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.15); }
+}
+.notif-pulse { animation: notif-pulse 1s ease-in-out 3; }

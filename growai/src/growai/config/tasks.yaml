@@ -1,0 +1,90 @@
+ingestion_task:
+  description: >
+    Use ingestion_tool to fetch OHLCV data for the given symbols.
+    Do NOT hallucinate. Only return tool output.
+  expected_output: >
+    JSON with keys: symbols, data, meta
+  agent: ingestion_agent
+
+validation_task:
+  description: >
+    Use validation_tool to clean and validate the ingested financial data.
+    Do NOT hallucinate. Return ONLY the tool output.
+  expected_output: >
+    JSON with keys: symbols, data, validation_report
+  agent: validation_agent
+
+feature_engineering_task:
+  description: >
+    Use feature_tool to generate financial features from validated data.
+    Do NOT hallucinate. Return ONLY the tool output.
+  expected_output: >
+    JSON with keys: symbols, features
+  agent: feature_engineering_agent
+
+eda_task:
+  description: >
+    Use eda_tool to analyze financial features and extract statistical insights.
+    Do NOT hallucinate. Return ONLY the tool output.
+  expected_output: >
+    JSON with keys: eda
+  agent: eda_agent
+
+insight_task:
+  description: >
+    Use insight_tool to generate insights from EDA output.
+    Do NOT hallucinate. Return ONLY the tool output.
+  expected_output: >
+    JSON with keys: insights
+  agent: insight_agent
+
+
+prediction_task:
+  description: >
+    Use prediction_tool to forecast future returns based on features.
+    Do NOT hallucinate. Return ONLY the tool output.
+  expected_output: >
+    JSON with keys: predictions, confidence
+  agent: prediction_agent
+
+finance_task:
+  description: >
+    Use finance_tool to compute expected return, risk, and Sharpe ratio.
+    Do NOT hallucinate. Return ONLY the tool output.
+  expected_output: >
+    JSON with keys: finance_metrics
+  agent: finance_agent
+
+portfolio_task:
+  description: >
+    Use portfolio_tool to allocate investment across assets optimally.
+    Do NOT hallucinate. Return ONLY the tool output.
+  expected_output: >
+    JSON with keys: portfolio (weights, expected_return, risk)
+  agent: portfolio_agent
+
+decision_task:
+  description: >
+    Use decision_tool to generate actionable investment decisions with reasoning.
+    Do NOT hallucinate. Return ONLY the tool output.
+  expected_output: >
+    JSON with keys: decision (action, reasoning, allocation, confidence)
+  agent: decision_agent
+
+
+trust_task:
+  description: >
+    Use trust_tool to compute trust score from decision outputs and data quality.
+    Do NOT hallucinate. Return ONLY the tool output.
+  expected_output: >
+    JSON with keys: trust_score
+  agent: trust_agent
+
+meta_task:
+  description: >
+    Use meta_tool to evaluate final investment decision using trust score.
+    Decide whether to INVEST, PARTIAL_INVEST, or NO_ACTION.
+    Do NOT hallucinate. Return ONLY the tool output.
+  expected_output: >
+    JSON with keys: final_decision (status, adjusted_allocation, reason)
+  agent: meta_agent

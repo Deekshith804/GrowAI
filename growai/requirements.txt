@@ -1,0 +1,22 @@
+# === Backend ===
+flask
+flask-cors
+
+# === Data ===
+pandas
+numpy
+scikit-learn
+
+# === LLM / API ===
+requests
+python-dotenv
+
+# === CrewAI ===
+crewai
+langchain
+
+# === Utils ===
+pydantic
+
+# === Optional (better performance / logging) ===
+uvicorn

@@ -1,0 +1,14 @@
+{
+  "positions": {
+    "AAPL": {
+      "target_weight": 0.5,
+      "buy_price": 258.8999938964844,
+      "quantity": 159.75859781803436
+    },
+    "GOOG": {
+      "target_weight": 0.5,
+      "buy_price": 314.739990234375,
+      "quantity": 131.41482265790137
+    }
+  }
+}
