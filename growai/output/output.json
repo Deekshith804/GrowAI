@@ -5,7 +5,7 @@
     "GOOG"
   ],
   "inputs": {
-    "investment_amount": 18000.0,
+    "investment_amount": 88000.0,
     "risk_level": "high",
     "duration": "3mo"
   },
@@ -122,7 +122,7 @@
     "allocation": {
       "AAPL": {
         "weight": 0.348385,
-        "dollar_allocation": 6270.922496,
+        "dollar_allocation": 30657.843311,
         "predicted_return": 0.000101,
         "confidence": 0.986951,
         "volatility": 1.013221,
@@ -130,7 +130,7 @@
       },
       "GOOG": {
         "weight": 0.651615,
-        "dollar_allocation": 11729.077504,
+        "dollar_allocation": 57342.156689,
         "predicted_return": 0.002405,
         "confidence": 0.980083,
         "volatility": 1.020321,
@@ -239,9 +239,9 @@
       "nrp_return": -0.223688,
       "rp_return": -0.223688,
       "market_return": -0.197682,
-      "improvement": 0.0,
+      "improvement": -0.0,
       "impact_level": "NO_IMPACT",
-      "insight": "Rebalancer maintained similar performance during this crash",
+      "insight": "Rebalancer slightly underperformed in this scenario",
       "note": "Evaluated with daily rebalance simulation using crash-specific overrides."
     },
     "financial_crisis_2008": {
@@ -285,16 +285,16 @@
       "nrp_return": -0.302511,
       "rp_return": -0.302511,
       "market_return": -0.291502,
-      "improvement": -0.0,
+      "improvement": 0.0,
       "impact_level": "NO_IMPACT",
-      "insight": "Rebalancer slightly underperformed in this scenario",
+      "insight": "Rebalancer maintained similar performance during this crash",
       "note": "Evaluated with daily rebalance simulation using crash-specific overrides."
     }
   },
   "crash_summary": {
     "best_case": "financial_crisis_2008",
     "max_improvement": 0.013764,
-    "worst_case": "tech_crash_2022",
+    "worst_case": "covid_2020",
     "avg_improvement": 0.003441
   },
   "final_decision": {
@@ -302,7 +302,7 @@
     "adjusted_allocation": {
       "AAPL": {
         "weight": 0.348385,
-        "dollar_allocation": 6270.922496,
+        "dollar_allocation": 30657.843311,
         "predicted_return": 0.000101,
         "confidence": 0.986951,
         "volatility": 1.013221,
@@ -310,7 +310,7 @@
       },
       "GOOG": {
         "weight": 0.651615,
-        "dollar_allocation": 11729.077504,
+        "dollar_allocation": 57342.156689,
         "predicted_return": 0.002405,
         "confidence": 0.980083,
         "volatility": 1.020321,
